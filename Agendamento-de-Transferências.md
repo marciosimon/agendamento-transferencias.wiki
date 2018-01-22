@@ -31,7 +31,7 @@
 
 * Maven para gerenciamento das dependências do projeto, como também fazer a geração do jar executável da aplicação.
 
-* JUnit e Mockito para testes unitários, sendo que efetuei o teste unitário somente da classe AgendamentoServiceImpl, já que é a única classe de serviço que tem lógica de negócio (cálculo da taxa de agendamento. Como nos outros casos, a camada de serviço servia simplesmente para chamadas das classes de acesso a banco (repositórios ou dao´s), não existia necessidade do mesmo.
+* JUnit e Mockito para testes unitários, sendo que efetuei o teste unitário somente da classe AgendamentoServiceImpl, já que é a única classe de serviço que tem lógica de negócio (cálculo da taxa de agendamento). Como nos outros casos, a camada de serviço servia simplesmente para chamadas das classes de acesso a banco (repositórios ou dao´s), não existia necessidade do mesmo.
 
 * As páginas JSP utilizam taglibs do Spring MVC e JSTL, e algumas classes de estilo do bootstrap.
 
