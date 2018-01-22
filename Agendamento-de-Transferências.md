@@ -61,4 +61,6 @@
 
 * Implementação de DAO´s genéricos.
 
-* Melhoria na parte visual do sistema (layouts de forms, tabelas e botões).
+* Melhoria na parte visual do sistema (layouts de forms, tabelas e inserção de componente de calendário).
+
+* Uso do Ajax para cálculo da taxa de agendamento de acordo com que o usuário efetua a mudança no valor da data de agendamento.
