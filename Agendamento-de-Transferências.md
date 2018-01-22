@@ -13,4 +13,16 @@
 
 ### Escolhas de Arquitetura
 
+
 ### Passos para execução do projeto
+1. Efetuar a importação do projeto no Eclipse.
+
+2. Alterar o arquivo application.properties que está localizado em src/main/resources configurando qual banco de dados será utilizado para efetuar a criação das tabelas.
+
+3. Criar o database no banco de dados escolhido.
+
+4. Executar a classe Application contida no pacote br.com.msf para execução do Spring boot ou efetuar um maven install para  geração do jar executável. Sendo que no momento da subida do contexto, é executado um script que popula as tabelas básicas.
+
+5. Acessar a aplicação através da seguinte url: http://localhost/agendamento/
+
+4. 
