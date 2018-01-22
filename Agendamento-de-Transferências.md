@@ -1,5 +1,16 @@
 ## Sistema de Agendamento de Transferências
 
+### Passos para execução do projeto
+1. Efetuar a importação do projeto no Eclipse.
+
+2. Alterar o arquivo application.properties que está localizado em src/main/resources configurando qual banco de dados será utilizado para efetuar a criação das tabelas.
+
+3. Criar o database no banco de dados escolhido.
+
+4. Executar a classe Application contida no pacote br.com.msf para execução do Spring boot ou efetuar um maven install para  geração do jar executável. Sendo que no momento da subida do contexto, é executado um script que popula as tabelas básicas.
+
+5. Acessar a aplicação através da seguinte url: http://localhost/agendamento/
+
 ### Tecnologias Utilizadas
 * Java: 1.8.0
 * Maven: 3.5.2
@@ -12,6 +23,17 @@
 * Bootstrap: 4.0
 
 ### Escolhas de Arquitetura
+* Spring Boot para efetuar a subida da aplicação com uma versão de Tomcat embarcada.
+
+* Spring MVC para construção das controllers.
+
+* Spring Data para fazer a parte de acesso a banco de dados utilizando o JPA.
+
+* Maven para gerenciamento das dependências do projeto, como também fazer a geração do jar executável da aplicação.
+
+* JUnit e Mockito para testes unitários, sendo que efetuei o teste unitário somente da classe AgendamentoServiceImpl, já que é a única classe de serviço que tem lógica de negócio (cálculo da taxa de agendamento. Como nos outros casos, a camada de serviço servia simplesmente para chamadas das classes de acesso a banco (repositórios ou dao´s), não existia necessidade do mesmo.
+
+* As páginas JSP utilizam taglibs do Spring MVC e JSTL, e algumas classes de estilo do bootstrap.
 
 ### Pacotes do Projeto
 **br.com.msf:** Contém a classe que efetua a execução do Spring boot.
@@ -34,13 +56,9 @@
 
 **br.com.msf.validator:** Classes de validação dos formulário construídos via Spring MVC
 
-### Passos para execução do projeto
-1. Efetuar a importação do projeto no Eclipse.
+### Sugestões de melhorias para uma próxima versão
+* Troca da camada de apresentação para o uso de Angular ou Thymeleaf. Já que acabei utilizando essa definição atual por conta de prazo.
 
-2. Alterar o arquivo application.properties que está localizado em src/main/resources configurando qual banco de dados será utilizado para efetuar a criação das tabelas.
+* Implementação de DAO´s genéricos.
 
-3. Criar o database no banco de dados escolhido.
-
-4. Executar a classe Application contida no pacote br.com.msf para execução do Spring boot ou efetuar um maven install para  geração do jar executável. Sendo que no momento da subida do contexto, é executado um script que popula as tabelas básicas.
-
-5. Acessar a aplicação através da seguinte url: http://localhost/agendamento/
+* Melhoria na parte visual do sistema (layouts de forms, tabelas e botões).
