@@ -11,4 +11,6 @@
 * JSTL: 1.2
 * Bootstrap: 4.0
 
-### Motivações
+### Escolhas de Arquitetura
+
+### Passos para execução do projeto
