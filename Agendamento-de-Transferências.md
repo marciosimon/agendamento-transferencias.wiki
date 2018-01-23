@@ -23,6 +23,8 @@
 * Bootstrap: 4.0
 
 ### Escolhas de Arquitetura
+Construída com base no Spring, que dispõe para o programador diversas tecnologias, que simplificam o desenvolvimento de código de infraestrutura. Nesta iniciativa encontraremos projetos que atendem desde a arquitetura da aplicação até sua implantação.
+
 * Spring Boot para efetuar a subida da aplicação com uma versão de Tomcat embarcada.
 
 * Spring MVC para construção das controllers.
